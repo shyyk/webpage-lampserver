@@ -1,0 +1,16 @@
+# Ignore database credentials
+db.php
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+.vscode/
+.idea/
+
+# Ignore cache / temp
+*.cache
